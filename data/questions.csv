@@ -1,0 +1,1001 @@
+question,category,urgency
+How do I handle missing values in my dataset? - assignment due soon,Machine Learning,High
+Could you help me understand What's the difference between epoch and iteration??,Deep Learning,Normal
+For future reference: How do I convert a string to an integer in Python?,Python/Programming,Low
+Can't figure out How do I handle overfitting in my model? - tried everything,Machine Learning,High
+What's the mathematical intuition behind PCA?,Conceptual/Theory,Normal
+How do I remove duplicates from my dataset? - this is blocking my progress,Data Processing,High
+System crashed after How do I remove duplicates from my dataset? - need immediate help!,Data Processing,Critical
+What's the difference between parametric and non-parametric models? - this is blocking my progress,Conceptual/Theory,High
+What activation function should I use? - this is blocking my progress,Deep Learning,High
+Nothing is working! How do I tune hyperparameters effectively?,Machine Learning,Critical
+For future reference: What's the difference between parametric and non-parametric models?,Conceptual/Theory,Low
+Can't figure out When should I use Random Forest vs Logistic Regression? - tried everything,Machine Learning,High
+How do I choose the number of layers and neurons?,Deep Learning,Normal
+Really struggling with: How do I install packages using pip?,Python/Programming,High
+Can't figure out How do I prevent vanishing gradients? - tried everything,Deep Learning,High
+"Out of curiosity, What's the purpose of __init__ in a class?",Python/Programming,Low
+Could you help me understand How do I use transfer learning effectively??,Deep Learning,Normal
+"Out of curiosity, How do I create new features from existing ones?",Data Processing,Low
+How do I handle missing values in my dataset?,Machine Learning,Normal
+Just wondering about How do I read a CSV file using pandas? - no rush,Python/Programming,Low
+Could you help me understand How do I choose between classification and regression??,Machine Learning,Normal
+Question about: Can you explain gradient descent intuitively?,Conceptual/Theory,Normal
+What's the difference between parametric and non-parametric models?,Conceptual/Theory,Normal
+Could you help me understand What's an autoencoder and when would I use it??,Deep Learning,Normal
+Quick question: What's the difference between parametric and non-parametric models?,Conceptual/Theory,Normal
+I'm curious about How do I convert a string to an integer in Python?,Python/Programming,Normal
+How do I build a neural network from scratch? - assignment due soon,Deep Learning,High
+What's the difference between a list and a tuple in Python? - assignment due soon,Python/Programming,High
+How do I remove duplicates from my dataset? - been stuck for hours,Data Processing,High
+For future reference: What's the purpose of __init__ in a class?,Python/Programming,Low
+Question about: How do I save and load my trained model?,Machine Learning,Normal
+How do I merge two dictionaries in Python?,Python/Programming,Normal
+I'm curious about How do I perform cross-validation correctly?,Machine Learning,Normal
+I'm curious about How do I choose the number of layers and neurons?,Deep Learning,Normal
+Could you help me understand How do I vectorize text data efficiently??,Data Processing,Normal
+System crashed after What's the mathematical intuition behind PCA? - need immediate help!,Conceptual/Theory,Critical
+What's the mathematical intuition behind PCA?,Conceptual/Theory,Normal
+What preprocessing steps are essential before training?,Data Processing,Normal
+Could you help me understand Why is my function returning None??,Python/Programming,Normal
+What's the best way to handle outliers? - been stuck for hours,Data Processing,High
+Optional question about What's feature scaling and when do I need it?,Machine Learning,Low
+For future reference: What's the best way to handle outliers?,Data Processing,Low
+Quick question: Why do we need activation functions?,Conceptual/Theory,Normal
+When you have time: What's the difference between SGD and Adam?,Deep Learning,Low
+For future reference: How do I convert a string to an integer in Python?,Python/Programming,Low
+Question about: How do I install packages using pip?,Python/Programming,Normal
+Really struggling with: What does 'NoneType' object has no attribute mean?,Python/Programming,High
+I'm curious about How do I interpret a confusion matrix?,Machine Learning,Normal
+Could you help me understand How do I deal with missing data??,Data Processing,Normal
+"Out of curiosity, How do I tune hyperparameters effectively?",Machine Learning,Low
+Could you help me understand What's the intuition behind backpropagation??,Conceptual/Theory,Normal
+Could you help me understand How do I create a virtual environment??,Python/Programming,Normal
+Can't figure out What learning rate should I start with? - tried everything,Deep Learning,High
+When should I use Random Forest vs Logistic Regression? - this is blocking my progress,Machine Learning,High
+What's the connection between linear algebra and ML? - this is blocking my progress,Conceptual/Theory,High
+Can't figure out How do I choose the right optimizer? - tried everything,Deep Learning,High
+Question about: What's the purpose of dropout in neural networks?,Deep Learning,Normal
+Can't figure out How do I handle high-cardinality categorical features? - tried everything,Data Processing,High
+Can't figure out How do I choose the right optimizer? - tried everything,Deep Learning,High
+Emergency: How do I save and load my trained model? - presentation tomorrow!,Machine Learning,Critical
+How do I implement k-fold cross-validation? - this is blocking my progress,Machine Learning,High
+Really struggling with: Why is data quality more important than algorithm choice?,Conceptual/Theory,High
+Question about: How do I handle exceptions in Python?,Python/Programming,Normal
+Optional question about How do I implement a CNN for image classification?,Deep Learning,Low
+For future reference: What's the intuition behind backpropagation?,Conceptual/Theory,Low
+Quick question: Can you explain cross-entropy loss intuitively?,Conceptual/Theory,Normal
+How do I read a CSV file using pandas?,Python/Programming,Normal
+Could you help me understand How do I interpret a confusion matrix??,Machine Learning,Normal
+For future reference: Why do we need activation functions?,Conceptual/Theory,Low
+Emergency: What's the difference between CNN and RNN? - presentation tomorrow!,Deep Learning,Critical
+Question about: What's the connection between linear algebra and ML?,Conceptual/Theory,Normal
+How do I implement k-fold cross-validation?,Machine Learning,Normal
+Could you help me understand Why do we need activation functions??,Conceptual/Theory,Normal
+Why is my model accuracy so low? - assignment due soon,Machine Learning,High
+My code is completely broken - What's the relationship between statistics and ML?,Conceptual/Theory,Critical
+My code is completely broken - How do I handle text data for ML?,Data Processing,Critical
+My code is completely broken - What's TF-IDF and how do I implement it?,Data Processing,Critical
+Can't figure out Can you explain the curse of dimensionality? - tried everything,Conceptual/Theory,High
+For future reference: How do I handle missing values in my dataset?,Machine Learning,Low
+How do I debug my Python script?,Python/Programming,Normal
+For future reference: How do I implement k-fold cross-validation?,Machine Learning,Low
+URGENT: What does 'NoneType' object has no attribute mean?,Python/Programming,Critical
+When you have time: How do I handle imbalanced datasets?,Machine Learning,Low
+How do I save and load my trained model? - this is blocking my progress,Machine Learning,High
+When you have time: Why is my loss not decreasing during training?,Deep Learning,Low
+Could you help me understand What activation function should I use??,Deep Learning,Normal
+Quick question: What's the difference between SGD and Adam?,Deep Learning,Normal
+Why is my neural network not converging? - been stuck for hours,Deep Learning,High
+For future reference: Why am I getting a KeyError when accessing my dictionary?,Python/Programming,Low
+Quick question: Why is my neural network not converging?,Deep Learning,Normal
+Why is my model performing well on training but poorly on test data?,Machine Learning,Normal
+"What's the difference between AI, ML, and Deep Learning? - assignment due soon",Conceptual/Theory,High
+Question about: What's label encoding vs one-hot encoding?,Data Processing,Normal
+"Out of curiosity, Why is my neural network not converging?",Deep Learning,Low
+Question about: Why is my for loop not working as expected?,Python/Programming,Normal
+Question about: How do I encode categorical variables?,Data Processing,Normal
+Why am I getting a KeyError when accessing my dictionary? - assignment due soon,Python/Programming,High
+Can you explain the curse of dimensionality?,Conceptual/Theory,Normal
+How do I merge two dictionaries in Python?,Python/Programming,Normal
+What's the best way to handle skewed data?,Data Processing,Normal
+Quick question: How do I handle datetime features?,Data Processing,Normal
+How do I split my data properly? - been stuck for hours,Data Processing,High
+Really struggling with: Can you explain gradient descent intuitively?,Conceptual/Theory,High
+Question about: What's the purpose of the loss function?,Conceptual/Theory,Normal
+For future reference: What's the no free lunch theorem?,Conceptual/Theory,Low
+HELP! How do I interpret a confusion matrix? - deadline in 2 hours!,Machine Learning,Critical
+Could you help me understand How do I perform feature selection??,Machine Learning,Normal
+Could you help me understand How do I choose between classification and regression??,Machine Learning,Normal
+Just wondering about How do I choose the right optimizer? - no rush,Deep Learning,Low
+Just wondering about Why is data quality more important than algorithm choice? - no rush,Conceptual/Theory,Low
+Quick question: Why is my neural network not converging?,Deep Learning,Normal
+Could you help me understand What's TF-IDF and how do I implement it??,Data Processing,Normal
+Question about: What's label encoding vs one-hot encoding?,Data Processing,Normal
+For future reference: How do I create new features from existing ones?,Data Processing,Low
+Really struggling with: Can you explain gradient descent intuitively?,Conceptual/Theory,High
+How do I use transfer learning effectively? - assignment due soon,Deep Learning,High
+Optional question about How do I debug a neural network that's not learning?,Deep Learning,Low
+Question about: What's the purpose of train-test split?,Machine Learning,Normal
+What's the no free lunch theorem? - this is blocking my progress,Conceptual/Theory,High
+Quick question: How do I iterate through a dictionary in Python?,Python/Programming,Normal
+When you have time: How do I prevent vanishing gradients?,Deep Learning,Low
+Could you help me understand What's the difference between supervised and unsupervised learning??,Machine Learning,Normal
+HELP! Why do we need to shuffle data before training? - deadline in 2 hours!,Conceptual/Theory,Critical
+I'm curious about How do I handle text data for ML?,Data Processing,Normal
+Optional question about What's batch normalization and when should I use it?,Deep Learning,Low
+Really struggling with: What's the difference between epoch and iteration?,Deep Learning,High
+System crashed after What metrics should I use to evaluate my classifier? - need immediate help!,Machine Learning,Critical
+Quick question: Why is my loss not decreasing during training?,Deep Learning,Normal
+Really struggling with: How do I fix this IndentationError in my Python code?,Python/Programming,High
+Just wondering about What's the difference between a list and a tuple in Python? - no rush,Python/Programming,Low
+Optional question about What's the purpose of the loss function?,Conceptual/Theory,Low
+What's feature scaling and when do I need it? - this is blocking my progress,Machine Learning,High
+Could you help me understand What's the relationship between statistics and ML??,Conceptual/Theory,Normal
+I'm curious about What's the difference between a list and a tuple in Python?,Python/Programming,Normal
+For future reference: What's data augmentation and when should I use it?,Data Processing,Low
+How do I handle GPU memory issues? - been stuck for hours,Deep Learning,High
+For future reference: What's the purpose of dropout in neural networks?,Deep Learning,Low
+Could you help me understand What's label encoding vs one-hot encoding??,Data Processing,Normal
+How do I handle missing values in my dataset?,Machine Learning,Normal
+How do I handle GPU memory issues?,Deep Learning,Normal
+Quick question: How do I handle overfitting in my model?,Machine Learning,Normal
+Could you help me understand What's the purpose of __init__ in a class??,Python/Programming,Normal
+Can't figure out What's one-hot encoding and when do I use it? - tried everything,Data Processing,High
+Quick question: What's the best way to handle file paths in Python?,Python/Programming,Normal
+What's the connection between linear algebra and ML? - assignment due soon,Conceptual/Theory,High
+"Out of curiosity, How do I perform cross-validation correctly?",Machine Learning,Low
+What's the difference between epoch and iteration? - assignment due soon,Deep Learning,High
+"Out of curiosity, How do I handle missing values in my dataset?",Machine Learning,Low
+What's the difference between precision and recall? - assignment due soon,Machine Learning,High
+Emergency: What's regularization and why is it important? - presentation tomorrow!,Machine Learning,Critical
+What learning rate should I start with?,Deep Learning,Normal
+I'm curious about How do I debug a neural network that's not learning?,Deep Learning,Normal
+My code is completely broken - What's the difference between CNN and RNN?,Deep Learning,Critical
+Optional question about How do I create a virtual environment?,Python/Programming,Low
+When you have time: How do I deal with missing data?,Data Processing,Low
+When you have time: How do I implement a CNN for image classification?,Deep Learning,Low
+I'm curious about What's the purpose of __init__ in a class?,Python/Programming,Normal
+Could you help me understand How do I merge multiple dataframes??,Data Processing,Normal
+When you have time: How do I handle text data for ML?,Data Processing,Low
+Can't figure out Can you explain regularization intuitively? - tried everything,Conceptual/Theory,High
+I'm curious about What's label encoding vs one-hot encoding?,Data Processing,Normal
+Question about: What's the universal approximation theorem?,Conceptual/Theory,Normal
+Could you help me understand How do I debug my Python script??,Python/Programming,Normal
+Why am I getting a KeyError when accessing my dictionary?,Python/Programming,Normal
+For future reference: How do I create a virtual environment?,Python/Programming,Low
+I'm curious about How do I handle text data for ML?,Data Processing,Normal
+Quick question: How do I implement backpropagation?,Deep Learning,Normal
+System crashed after Why is my model performing well on training but poorly on test data? - need immediate help!,Machine Learning,Critical
+How do I normalize my features?,Data Processing,Normal
+Question about: How do I read a CSV file using pandas?,Python/Programming,Normal
+Quick question: What's the bias-variance tradeoff?,Machine Learning,Normal
+Could you help me understand What's the difference between generative and discriminative models??,Conceptual/Theory,Normal
+I'm curious about How do I implement attention mechanisms?,Deep Learning,Normal
+Can't figure out How do I prevent vanishing gradients? - tried everything,Deep Learning,High
+Can't figure out How do I perform feature selection? - tried everything,Machine Learning,High
+"Out of curiosity, Why do we need activation functions?",Conceptual/Theory,Low
+Could you help me understand How do I create a virtual environment??,Python/Programming,Normal
+Could you help me understand Why is my model accuracy so low??,Machine Learning,Normal
+Just wondering about What's the purpose of train-test split? - no rush,Machine Learning,Low
+Could you help me understand What's the no free lunch theorem??,Conceptual/Theory,Normal
+I'm curious about What's an autoencoder and when would I use it?,Deep Learning,Normal
+I'm curious about What preprocessing steps are essential before training?,Data Processing,Normal
+Could you help me understand What's the intuition behind backpropagation??,Conceptual/Theory,Normal
+I'm curious about How do I prevent vanishing gradients?,Deep Learning,Normal
+Question about: How do I use transfer learning effectively?,Deep Learning,Normal
+What learning rate should I start with?,Deep Learning,Normal
+"Out of curiosity, How do I handle exceptions in Python?",Python/Programming,Low
+Could you help me understand How do I use transfer learning effectively??,Deep Learning,Normal
+Question about: What's the connection between linear algebra and ML?,Conceptual/Theory,Normal
+Could you help me understand How do I handle text data for ML??,Data Processing,Normal
+Can you explain gradient descent intuitively? - this is blocking my progress,Conceptual/Theory,High
+"Out of curiosity, What does 'NoneType' object has no attribute mean?",Python/Programming,Low
+HELP! How do I handle overfitting in my model? - deadline in 2 hours!,Machine Learning,Critical
+Could you help me understand How do I iterate through a dictionary in Python??,Python/Programming,Normal
+"Out of curiosity, Why do we need to shuffle data before training?",Conceptual/Theory,Low
+Nothing is working! How do I perform cross-validation correctly?,Machine Learning,Critical
+System crashed after Can you explain regularization intuitively? - need immediate help!,Conceptual/Theory,Critical
+I'm curious about What's the difference between generative and discriminative models?,Conceptual/Theory,Normal
+I'm curious about How do I prevent vanishing gradients?,Deep Learning,Normal
+Why is my function returning None? - been stuck for hours,Python/Programming,High
+Quick question: Why am I getting a KeyError when accessing my dictionary?,Python/Programming,Normal
+Nothing is working! Why is my model accuracy so low?,Machine Learning,Critical
+How do I normalize my features? - been stuck for hours,Data Processing,High
+I'm curious about How do I use list comprehensions effectively?,Python/Programming,Normal
+HELP! How do I fix this IndentationError in my Python code? - deadline in 2 hours!,Python/Programming,Critical
+Really struggling with: What's one-hot encoding and when do I use it?,Data Processing,High
+Quick question: What's one-hot encoding and when do I use it?,Data Processing,Normal
+I'm curious about Why do we need to shuffle data before training?,Conceptual/Theory,Normal
+URGENT: What learning rate should I start with?,Deep Learning,Critical
+For future reference: How do I handle overfitting in my model?,Machine Learning,Low
+Can you explain cross-entropy loss intuitively? - this is blocking my progress,Conceptual/Theory,High
+Question about: What's the connection between linear algebra and ML?,Conceptual/Theory,Normal
+I'm curious about What's the mathematical intuition behind PCA?,Conceptual/Theory,Normal
+For future reference: What's the relationship between statistics and ML?,Conceptual/Theory,Low
+Could you help me understand How do I encode categorical variables??,Data Processing,Normal
+HELP! Why is my loss not decreasing during training? - deadline in 2 hours!,Deep Learning,Critical
+Why is my for loop not working as expected?,Python/Programming,Normal
+Could you help me understand What learning rate should I start with??,Deep Learning,Normal
+Quick question: What's label encoding vs one-hot encoding?,Data Processing,Normal
+I'm curious about When should I use Random Forest vs Logistic Regression?,Machine Learning,Normal
+How do I remove duplicates from my dataset?,Data Processing,Normal
+Quick question: How do I implement k-fold cross-validation?,Machine Learning,Normal
+For future reference: How do I interpret a confusion matrix?,Machine Learning,Low
+Can't figure out What's the difference between parametric and non-parametric models? - tried everything,Conceptual/Theory,High
+URGENT: What's the difference between == and is in Python?,Python/Programming,Critical
+How do I merge two dictionaries in Python?,Python/Programming,Normal
+"Out of curiosity, What's the difference between AI, ML, and Deep Learning?",Conceptual/Theory,Low
+I'm curious about How do I debug a neural network that's not learning?,Deep Learning,Normal
+System crashed after How do I debug a neural network that's not learning? - need immediate help!,Deep Learning,Critical
+Really struggling with: What's an autoencoder and when would I use it?,Deep Learning,High
+How do I handle imbalanced datasets? - been stuck for hours,Machine Learning,High
+Just wondering about What's the difference between append and extend? - no rush,Python/Programming,Low
+URGENT: How do I handle GPU memory issues?,Deep Learning,Critical
+I'm curious about How do I perform cross-validation correctly?,Machine Learning,Normal
+Optional question about Why is my for loop not working as expected?,Python/Programming,Low
+System crashed after How do I perform feature selection? - need immediate help!,Machine Learning,Critical
+Could you help me understand How do I split my data properly??,Data Processing,Normal
+Question about: How do I implement attention mechanisms?,Deep Learning,Normal
+How do I read a CSV file using pandas?,Python/Programming,Normal
+Question about: How do I read a CSV file using pandas?,Python/Programming,Normal
+How do I iterate through a dictionary in Python? - this is blocking my progress,Python/Programming,High
+Optional question about What's the best way to handle file paths in Python?,Python/Programming,Low
+Quick question: What's the no free lunch theorem?,Conceptual/Theory,Normal
+"What's the difference between AI, ML, and Deep Learning? - this is blocking my progress",Conceptual/Theory,High
+What's label encoding vs one-hot encoding? - this is blocking my progress,Data Processing,High
+What's the difference between epoch and iteration?,Deep Learning,Normal
+How do I handle high-cardinality categorical features?,Data Processing,Normal
+Quick question: What's the difference between generative and discriminative models?,Conceptual/Theory,Normal
+Could you help me understand How do I create a virtual environment??,Python/Programming,Normal
+Could you help me understand Can you explain the curse of dimensionality??,Conceptual/Theory,Normal
+What's the difference between parametric and non-parametric models? - been stuck for hours,Conceptual/Theory,High
+Question about: How do I choose between classification and regression?,Machine Learning,Normal
+How do I use list comprehensions effectively?,Python/Programming,Normal
+Nothing is working! What's the purpose of dropout in neural networks?,Deep Learning,Critical
+Question about: Can you explain cross-entropy loss intuitively?,Conceptual/Theory,Normal
+Just wondering about What's the difference between SGD and Adam? - no rush,Deep Learning,Low
+I'm curious about What's feature scaling and when do I need it?,Machine Learning,Normal
+Could you help me understand How do I handle high-cardinality categorical features??,Data Processing,Normal
+"Out of curiosity, What's the relationship between statistics and ML?",Conceptual/Theory,Low
+Could you help me understand What's the difference between StandardScaler and MinMaxScaler??,Data Processing,Normal
+What's the best way to handle file paths in Python? - been stuck for hours,Python/Programming,High
+Could you help me understand What's the best way to handle skewed data??,Data Processing,Normal
+Question about: How do I perform feature selection?,Machine Learning,Normal
+How do I handle exceptions in Python? - this is blocking my progress,Python/Programming,High
+"Question about: What's the difference between AI, ML, and Deep Learning?",Conceptual/Theory,Normal
+Just wondering about How do I debug my Python script? - no rush,Python/Programming,Low
+When should I use Random Forest vs Logistic Regression? - been stuck for hours,Machine Learning,High
+System crashed after How do I interpret a confusion matrix? - need immediate help!,Machine Learning,Critical
+Optional question about What metrics should I use to evaluate my classifier?,Machine Learning,Low
+I'm curious about When should I use Random Forest vs Logistic Regression?,Machine Learning,Normal
+When you have time: What's the bias-variance tradeoff?,Machine Learning,Low
+Quick question: Why is my for loop not working as expected?,Python/Programming,Normal
+Could you help me understand How do I create new features from existing ones??,Data Processing,Normal
+URGENT: How do I handle high-cardinality categorical features?,Data Processing,Critical
+Could you help me understand How do I handle high-cardinality categorical features??,Data Processing,Normal
+What's the difference between epoch and iteration? - been stuck for hours,Deep Learning,High
+I'm curious about How do I handle missing values in my dataset?,Machine Learning,Normal
+Quick question: How do I convert a string to an integer in Python?,Python/Programming,Normal
+How do I interpret a confusion matrix? - assignment due soon,Machine Learning,High
+How do I handle datetime features?,Data Processing,Normal
+Question about: What's the difference between supervised and unsupervised learning?,Machine Learning,Normal
+Quick question: What's the difference between CNN and RNN?,Deep Learning,Normal
+Quick question: How do I choose the right optimizer?,Deep Learning,Normal
+Question about: How do I perform feature selection?,Machine Learning,Normal
+Quick question: Why am I getting an ImportError?,Python/Programming,Normal
+How do I handle datetime features? - this is blocking my progress,Data Processing,High
+Really struggling with: What metrics should I use to evaluate my classifier?,Machine Learning,High
+How do I use transfer learning effectively? - been stuck for hours,Deep Learning,High
+Optional question about How do I fix this IndentationError in my Python code?,Python/Programming,Low
+Can't figure out How do I handle GPU memory issues? - tried everything,Deep Learning,High
+System crashed after What's label encoding vs one-hot encoding? - need immediate help!,Data Processing,Critical
+Quick question: Why do neural networks work so well?,Conceptual/Theory,Normal
+"What's the difference between AI, ML, and Deep Learning? - been stuck for hours",Conceptual/Theory,High
+Just wondering about How do I install packages using pip? - no rush,Python/Programming,Low
+Quick question: Why is data quality more important than algorithm choice?,Conceptual/Theory,Normal
+Really struggling with: How do I debug my Python script?,Python/Programming,High
+Can you explain regularization intuitively? - this is blocking my progress,Conceptual/Theory,High
+Really struggling with: Why is my for loop not working as expected?,Python/Programming,High
+How do I implement backpropagation? - assignment due soon,Deep Learning,High
+Question about: How do I handle text data for ML?,Data Processing,Normal
+For future reference: What's feature scaling and when do I need it?,Machine Learning,Low
+Could you help me understand What's the best way to handle outliers??,Data Processing,Normal
+I'm curious about How do I perform feature selection?,Machine Learning,Normal
+"Out of curiosity, How do I handle exceptions in Python?",Python/Programming,Low
+How do I choose the right optimizer? - this is blocking my progress,Deep Learning,High
+I'm curious about How do I use transfer learning effectively?,Deep Learning,Normal
+Question about: How do I handle datetime features?,Data Processing,Normal
+I'm curious about How do I implement a CNN for image classification?,Deep Learning,Normal
+System crashed after What's the universal approximation theorem? - need immediate help!,Conceptual/Theory,Critical
+I'm curious about How do I iterate through a dictionary in Python?,Python/Programming,Normal
+Could you help me understand How do I handle high-cardinality categorical features??,Data Processing,Normal
+What's the difference between CNN and RNN? - been stuck for hours,Deep Learning,High
+Question about: What's the purpose of the loss function?,Conceptual/Theory,Normal
+"Quick question: What's the difference between AI, ML, and Deep Learning?",Conceptual/Theory,Normal
+I'm curious about Can you explain the curse of dimensionality?,Conceptual/Theory,Normal
+How do I merge multiple dataframes? - been stuck for hours,Data Processing,High
+What's the purpose of train-test split?,Machine Learning,Normal
+Optional question about What activation function should I use?,Deep Learning,Low
+"What's the difference between AI, ML, and Deep Learning? - this is blocking my progress",Conceptual/Theory,High
+System crashed after How do I build a neural network from scratch? - need immediate help!,Deep Learning,Critical
+How do I handle imbalanced datasets? - been stuck for hours,Machine Learning,High
+What's TF-IDF and how do I implement it? - assignment due soon,Data Processing,High
+Question about: How do I implement k-fold cross-validation?,Machine Learning,Normal
+Why is my function returning None?,Python/Programming,Normal
+URGENT: What preprocessing steps are essential before training?,Data Processing,Critical
+Quick question: What's label encoding vs one-hot encoding?,Data Processing,Normal
+Quick question: What's the best way to handle file paths in Python?,Python/Programming,Normal
+Could you help me understand How do I implement attention mechanisms??,Deep Learning,Normal
+How do I vectorize text data efficiently? - assignment due soon,Data Processing,High
+Question about: How do I encode categorical variables?,Data Processing,Normal
+Question about: How do I save and load my trained model?,Machine Learning,Normal
+How do I install packages using pip? - this is blocking my progress,Python/Programming,High
+I'm curious about Can you explain cross-entropy loss intuitively?,Conceptual/Theory,Normal
+Quick question: How do I debug my Python script?,Python/Programming,Normal
+Question about: How do I fix this IndentationError in my Python code?,Python/Programming,Normal
+When you have time: What's TF-IDF and how do I implement it?,Data Processing,Low
+How do I iterate through a dictionary in Python? - been stuck for hours,Python/Programming,High
+Why is data quality more important than algorithm choice? - been stuck for hours,Conceptual/Theory,High
+Question about: What's the mathematical intuition behind PCA?,Conceptual/Theory,Normal
+"Out of curiosity, How do I tune hyperparameters effectively?",Machine Learning,Low
+Quick question: Can you explain ensemble methods conceptually?,Conceptual/Theory,Normal
+When you have time: How do I remove duplicates from my dataset?,Data Processing,Low
+Could you help me understand How do I merge multiple dataframes??,Data Processing,Normal
+What's the difference between StandardScaler and MinMaxScaler? - this is blocking my progress,Data Processing,High
+Can't figure out What preprocessing steps are essential before training? - tried everything,Data Processing,High
+Quick question: Can you explain cross-entropy loss intuitively?,Conceptual/Theory,Normal
+When you have time: What does 'NoneType' object has no attribute mean?,Python/Programming,Low
+Question about: How do I handle GPU memory issues?,Deep Learning,Normal
+How do I prevent vanishing gradients?,Deep Learning,Normal
+Can you explain regularization intuitively?,Conceptual/Theory,Normal
+What's batch normalization and when should I use it? - been stuck for hours,Deep Learning,High
+Could you help me understand How do I implement attention mechanisms??,Deep Learning,Normal
+For future reference: What's the connection between linear algebra and ML?,Conceptual/Theory,Low
+Quick question: Why am I getting an ImportError?,Python/Programming,Normal
+"Out of curiosity, Why is my neural network not converging?",Deep Learning,Low
+Could you help me understand How do I handle text data for ML??,Data Processing,Normal
+Really struggling with: What's regularization and why is it important?,Machine Learning,High
+Could you help me understand What metrics should I use to evaluate my classifier??,Machine Learning,Normal
+Quick question: What metrics should I use to evaluate my classifier?,Machine Learning,Normal
+Optional question about How do I perform feature selection?,Machine Learning,Low
+Could you help me understand What's the difference between == and is in Python??,Python/Programming,Normal
+When you have time: How do I fix this IndentationError in my Python code?,Python/Programming,Low
+Can't figure out How do I install packages using pip? - tried everything,Python/Programming,High
+I'm curious about What does 'NoneType' object has no attribute mean?,Python/Programming,Normal
+How do I create new features from existing ones? - assignment due soon,Data Processing,High
+What's label encoding vs one-hot encoding? - this is blocking my progress,Data Processing,High
+What's the mathematical intuition behind PCA? - been stuck for hours,Conceptual/Theory,High
+What's the intuition behind backpropagation? - this is blocking my progress,Conceptual/Theory,High
+How do I handle overfitting in my model? - been stuck for hours,Machine Learning,High
+I'm curious about How do I debug a neural network that's not learning?,Deep Learning,Normal
+Can't figure out How do I handle GPU memory issues? - tried everything,Deep Learning,High
+I'm curious about How do I perform feature selection?,Machine Learning,Normal
+I'm curious about What's batch normalization and when should I use it?,Deep Learning,Normal
+"Out of curiosity, How do I use transfer learning effectively?",Deep Learning,Low
+Could you help me understand What does 'NoneType' object has no attribute mean??,Python/Programming,Normal
+"Out of curiosity, How do I handle GPU memory issues?",Deep Learning,Low
+I'm curious about What preprocessing steps are essential before training?,Data Processing,Normal
+Quick question: How do I use list comprehensions effectively?,Python/Programming,Normal
+Optional question about Why do we need to shuffle data before training?,Conceptual/Theory,Low
+What's the best way to handle file paths in Python?,Python/Programming,Normal
+I'm curious about What's one-hot encoding and when do I use it?,Data Processing,Normal
+Optional question about Can you explain gradient descent intuitively?,Conceptual/Theory,Low
+Could you help me understand Can you explain cross-entropy loss intuitively??,Conceptual/Theory,Normal
+Question about: Can you explain cross-entropy loss intuitively?,Conceptual/Theory,Normal
+Could you help me understand What's the intuition behind backpropagation??,Conceptual/Theory,Normal
+I'm curious about How do I create new features from existing ones?,Data Processing,Normal
+Optional question about Can you explain ensemble methods conceptually?,Conceptual/Theory,Low
+Could you help me understand What's the difference between parametric and non-parametric models??,Conceptual/Theory,Normal
+Really struggling with: What's the best way to handle file paths in Python?,Python/Programming,High
+Quick question: How do I prevent vanishing gradients?,Deep Learning,Normal
+For future reference: What's the difference between generative and discriminative models?,Conceptual/Theory,Low
+For future reference: How do I merge multiple dataframes?,Data Processing,Low
+Could you help me understand How do I install packages using pip??,Python/Programming,Normal
+System crashed after What's the difference between SGD and Adam? - need immediate help!,Deep Learning,Critical
+Why is feature engineering important?,Conceptual/Theory,Normal
+System crashed after How do I handle high-cardinality categorical features? - need immediate help!,Data Processing,Critical
+Question about: How do I handle exceptions in Python?,Python/Programming,Normal
+Question about: How do I handle exceptions in Python?,Python/Programming,Normal
+Question about: How do I choose the number of layers and neurons?,Deep Learning,Normal
+What's one-hot encoding and when do I use it? - been stuck for hours,Data Processing,High
+Question about: How do I vectorize text data efficiently?,Data Processing,Normal
+What's feature scaling and when do I need it?,Machine Learning,Normal
+How do I choose the right optimizer? - been stuck for hours,Deep Learning,High
+I'm curious about How do I handle GPU memory issues?,Deep Learning,Normal
+Could you help me understand How do I handle high-cardinality categorical features??,Data Processing,Normal
+Can you explain cross-entropy loss intuitively? - been stuck for hours,Conceptual/Theory,High
+"Out of curiosity, How do I handle exceptions in Python?",Python/Programming,Low
+I'm curious about How do I handle GPU memory issues?,Deep Learning,Normal
+I'm curious about How do I remove duplicates from my dataset?,Data Processing,Normal
+Quick question: Can you explain the curse of dimensionality?,Conceptual/Theory,Normal
+For future reference: What's one-hot encoding and when do I use it?,Data Processing,Low
+Why do we need to shuffle data before training?,Conceptual/Theory,Normal
+How do I convert a string to an integer in Python? - been stuck for hours,Python/Programming,High
+Can't figure out How do I create new features from existing ones? - tried everything,Data Processing,High
+HELP! How do I choose the number of layers and neurons? - deadline in 2 hours!,Deep Learning,Critical
+Quick question: Why do we need activation functions?,Conceptual/Theory,Normal
+How do I create new features from existing ones? - assignment due soon,Data Processing,High
+My code is completely broken - What's label encoding vs one-hot encoding?,Data Processing,Critical
+I'm curious about How do I choose between classification and regression?,Machine Learning,Normal
+Why is my loss not decreasing during training?,Deep Learning,Normal
+What learning rate should I start with? - assignment due soon,Deep Learning,High
+Quick question: When should I use Random Forest vs Logistic Regression?,Machine Learning,Normal
+Could you help me understand How do I interpret a confusion matrix??,Machine Learning,Normal
+How do I debug my Python script?,Python/Programming,Normal
+I'm curious about What's data augmentation and when should I use it?,Data Processing,Normal
+Could you help me understand What's the difference between a list and a tuple in Python??,Python/Programming,Normal
+Just wondering about Why am I getting an ImportError? - no rush,Python/Programming,Low
+Quick question: What's the difference between SGD and Adam?,Deep Learning,Normal
+Question about: What's the best way to handle outliers?,Data Processing,Normal
+I'm curious about Why is my for loop not working as expected?,Python/Programming,Normal
+Really struggling with: What's an autoencoder and when would I use it?,Deep Learning,High
+Why is my model performing well on training but poorly on test data? - been stuck for hours,Machine Learning,High
+Quick question: What's feature scaling and when do I need it?,Machine Learning,Normal
+What's the connection between linear algebra and ML? - assignment due soon,Conceptual/Theory,High
+I'm curious about How do I handle high-cardinality categorical features?,Data Processing,Normal
+How do I debug a neural network that's not learning? - been stuck for hours,Deep Learning,High
+How do I interpret a confusion matrix? - this is blocking my progress,Machine Learning,High
+Quick question: How do I read a CSV file using pandas?,Python/Programming,Normal
+Why is my neural network not converging?,Deep Learning,Normal
+Quick question: How do I convert a string to an integer in Python?,Python/Programming,Normal
+Emergency: How do I handle datetime features? - presentation tomorrow!,Data Processing,Critical
+Nothing is working! How do I implement k-fold cross-validation?,Machine Learning,Critical
+Quick question: How do I merge two dictionaries in Python?,Python/Programming,Normal
+How do I create new features from existing ones? - this is blocking my progress,Data Processing,High
+Optional question about How do I handle GPU memory issues?,Deep Learning,Low
+Could you help me understand How do I perform feature selection??,Machine Learning,Normal
+Can't figure out Why is my loss not decreasing during training? - tried everything,Deep Learning,High
+I'm curious about What's the no free lunch theorem?,Conceptual/Theory,Normal
+Question about: What's the no free lunch theorem?,Conceptual/Theory,Normal
+Quick question: What's TF-IDF and how do I implement it?,Data Processing,Normal
+Emergency: How do I tune hyperparameters effectively? - presentation tomorrow!,Machine Learning,Critical
+Could you help me understand What's the universal approximation theorem??,Conceptual/Theory,Normal
+Question about: What's the best way to handle outliers?,Data Processing,Normal
+How do I debug my Python script?,Python/Programming,Normal
+What's the difference between epoch and iteration?,Deep Learning,Normal
+When you have time: What's the difference between == and is in Python?,Python/Programming,Low
+What's the no free lunch theorem? - been stuck for hours,Conceptual/Theory,High
+Really struggling with: What's the difference between == and is in Python?,Python/Programming,High
+What's the mathematical intuition behind PCA? - assignment due soon,Conceptual/Theory,High
+What's the purpose of dropout in neural networks?,Deep Learning,Normal
+Quick question: How do I read a CSV file using pandas?,Python/Programming,Normal
+I'm curious about Why is my model performing well on training but poorly on test data?,Machine Learning,Normal
+Just wondering about How do I implement backpropagation? - no rush,Deep Learning,Low
+"Out of curiosity, Why do we need to shuffle data before training?",Conceptual/Theory,Low
+Optional question about How do I create a virtual environment?,Python/Programming,Low
+Quick question: What's the difference between SGD and Adam?,Deep Learning,Normal
+Question about: Can you explain gradient descent intuitively?,Conceptual/Theory,Normal
+Question about: How do I clean messy data in pandas?,Data Processing,Normal
+What learning rate should I start with? - assignment due soon,Deep Learning,High
+Quick question: What's the purpose of train-test split?,Machine Learning,Normal
+What's the bias-variance tradeoff?,Machine Learning,Normal
+For future reference: Can you explain the curse of dimensionality?,Conceptual/Theory,Low
+I'm curious about How do I perform cross-validation correctly?,Machine Learning,Normal
+Just wondering about Why is my loss not decreasing during training? - no rush,Deep Learning,Low
+For future reference: Why do neural networks work so well?,Conceptual/Theory,Low
+I'm curious about What's one-hot encoding and when do I use it?,Data Processing,Normal
+Could you help me understand How do I merge two dictionaries in Python??,Python/Programming,Normal
+Just wondering about What's label encoding vs one-hot encoding? - no rush,Data Processing,Low
+Really struggling with: What's the connection between linear algebra and ML?,Conceptual/Theory,High
+For future reference: Why do we need to shuffle data before training?,Conceptual/Theory,Low
+I'm curious about How do I use transfer learning effectively?,Deep Learning,Normal
+I'm curious about How do I interpret a confusion matrix?,Machine Learning,Normal
+Why is my function returning None? - this is blocking my progress,Python/Programming,High
+Quick question: When should I use Random Forest vs Logistic Regression?,Machine Learning,Normal
+Can you explain ensemble methods conceptually? - this is blocking my progress,Conceptual/Theory,High
+Question about: What's label encoding vs one-hot encoding?,Data Processing,Normal
+"Out of curiosity, How do I implement a CNN for image classification?",Deep Learning,Low
+System crashed after What's the connection between linear algebra and ML? - need immediate help!,Conceptual/Theory,Critical
+Quick question: What's the best way to handle skewed data?,Data Processing,Normal
+URGENT: How do I remove duplicates from my dataset?,Data Processing,Critical
+What's the difference between epoch and iteration? - this is blocking my progress,Deep Learning,High
+Really struggling with: What's the difference between parametric and non-parametric models?,Conceptual/Theory,High
+My code is completely broken - How do I handle imbalanced datasets?,Machine Learning,Critical
+Quick question: How do I implement attention mechanisms?,Deep Learning,Normal
+When you have time: How do I perform feature selection?,Machine Learning,Low
+Quick question: What's the difference between StandardScaler and MinMaxScaler?,Data Processing,Normal
+System crashed after How do I install packages using pip? - need immediate help!,Python/Programming,Critical
+Could you help me understand What's the no free lunch theorem??,Conceptual/Theory,Normal
+Really struggling with: How do I choose the right optimizer?,Deep Learning,High
+Question about: What's the best way to handle skewed data?,Data Processing,Normal
+When you have time: Can you explain gradient descent intuitively?,Conceptual/Theory,Low
+HELP! How do I clean messy data in pandas? - deadline in 2 hours!,Data Processing,Critical
+Can't figure out What's regularization and why is it important? - tried everything,Machine Learning,High
+Can't figure out Can you explain the curse of dimensionality? - tried everything,Conceptual/Theory,High
+When should I use Random Forest vs Logistic Regression? - assignment due soon,Machine Learning,High
+What's the difference between SGD and Adam?,Deep Learning,Normal
+Quick question: How do I encode categorical variables?,Data Processing,Normal
+Could you help me understand What learning rate should I start with??,Deep Learning,Normal
+Could you help me understand How do I use transfer learning effectively??,Deep Learning,Normal
+Just wondering about What's TF-IDF and how do I implement it? - no rush,Data Processing,Low
+Nothing is working! What's the purpose of train-test split?,Machine Learning,Critical
+Question about: How do I create new features from existing ones?,Data Processing,Normal
+Quick question: What's batch normalization and when should I use it?,Deep Learning,Normal
+Question about: What activation function should I use?,Deep Learning,Normal
+What's the difference between epoch and iteration?,Deep Learning,Normal
+Question about: How do I handle exceptions in Python?,Python/Programming,Normal
+Quick question: Can you explain gradient descent intuitively?,Conceptual/Theory,Normal
+Could you help me understand What's an autoencoder and when would I use it??,Deep Learning,Normal
+Question about: How do I choose between classification and regression?,Machine Learning,Normal
+Really struggling with: What's one-hot encoding and when do I use it?,Data Processing,High
+How do I interpret a confusion matrix?,Machine Learning,Normal
+How do I deal with missing data? - assignment due soon,Data Processing,High
+Quick question: How do I debug a neural network that's not learning?,Deep Learning,Normal
+"What's the difference between AI, ML, and Deep Learning?",Conceptual/Theory,Normal
+What's the difference between precision and recall?,Machine Learning,Normal
+I'm curious about What's label encoding vs one-hot encoding?,Data Processing,Normal
+Nothing is working! What activation function should I use?,Deep Learning,Critical
+I'm curious about What's batch normalization and when should I use it?,Deep Learning,Normal
+I'm curious about How do I build a neural network from scratch?,Deep Learning,Normal
+Just wondering about What's the purpose of train-test split? - no rush,Machine Learning,Low
+Could you help me understand What's the difference between generative and discriminative models??,Conceptual/Theory,Normal
+Quick question: How do I implement k-fold cross-validation?,Machine Learning,Normal
+Just wondering about What's regularization and why is it important? - no rush,Machine Learning,Low
+How do I normalize my features? - been stuck for hours,Data Processing,High
+Really struggling with: When should I use Random Forest vs Logistic Regression?,Machine Learning,High
+I'm curious about What activation function should I use?,Deep Learning,Normal
+Really struggling with: What's the difference between append and extend?,Python/Programming,High
+Just wondering about How do I implement backpropagation? - no rush,Deep Learning,Low
+Can't figure out How do I handle high-cardinality categorical features? - tried everything,Data Processing,High
+Can't figure out What's the difference between append and extend? - tried everything,Python/Programming,High
+Really struggling with: Why is my function returning None?,Python/Programming,High
+Question about: How do I merge two dictionaries in Python?,Python/Programming,Normal
+How do I implement attention mechanisms? - been stuck for hours,Deep Learning,High
+My code is completely broken - How do I perform cross-validation correctly?,Machine Learning,Critical
+Question about: What's the difference between parametric and non-parametric models?,Conceptual/Theory,Normal
+Can't figure out How do I choose the number of layers and neurons? - tried everything,Deep Learning,High
+How do I vectorize text data efficiently?,Data Processing,Normal
+"Really struggling with: What's the difference between AI, ML, and Deep Learning?",Conceptual/Theory,High
+Optional question about What's the difference between precision and recall?,Machine Learning,Low
+What's the best way to handle outliers?,Data Processing,Normal
+Question about: What's the best way to handle skewed data?,Data Processing,Normal
+Question about: Why do neural networks work so well?,Conceptual/Theory,Normal
+I'm curious about How do I perform feature selection?,Machine Learning,Normal
+For future reference: Can you explain gradient descent intuitively?,Conceptual/Theory,Low
+HELP! What's the best way to handle outliers? - deadline in 2 hours!,Data Processing,Critical
+For future reference: What's the purpose of train-test split?,Machine Learning,Low
+What's the best way to handle skewed data?,Data Processing,Normal
+For future reference: Why is my model performing well on training but poorly on test data?,Machine Learning,Low
+What's the difference between a list and a tuple in Python? - been stuck for hours,Python/Programming,High
+How do I clean messy data in pandas?,Data Processing,Normal
+Quick question: What's the purpose of the loss function?,Conceptual/Theory,Normal
+Question about: What's the difference between epoch and iteration?,Deep Learning,Normal
+Question about: How do I handle high-cardinality categorical features?,Data Processing,Normal
+Quick question: What's the difference between supervised and unsupervised learning?,Machine Learning,Normal
+For future reference: How do I handle GPU memory issues?,Deep Learning,Low
+When you have time: How do I install packages using pip?,Python/Programming,Low
+Can't figure out What's TF-IDF and how do I implement it? - tried everything,Data Processing,High
+"I'm curious about What's the difference between AI, ML, and Deep Learning?",Conceptual/Theory,Normal
+Could you help me understand How do I debug a neural network that's not learning??,Deep Learning,Normal
+Question about: How do I interpret a confusion matrix?,Machine Learning,Normal
+Can't figure out How do I implement a CNN for image classification? - tried everything,Deep Learning,High
+Just wondering about How do I choose between classification and regression? - no rush,Machine Learning,Low
+Quick question: What's regularization and why is it important?,Machine Learning,Normal
+System crashed after How do I merge multiple dataframes? - need immediate help!,Data Processing,Critical
+URGENT: How do I remove duplicates from my dataset?,Data Processing,Critical
+Could you help me understand What's the difference between supervised and unsupervised learning??,Machine Learning,Normal
+Can't figure out What's the difference between StandardScaler and MinMaxScaler? - tried everything,Data Processing,High
+Just wondering about How do I implement attention mechanisms? - no rush,Deep Learning,Low
+Why is my model performing well on training but poorly on test data? - assignment due soon,Machine Learning,High
+Emergency: How do I install packages using pip? - presentation tomorrow!,Python/Programming,Critical
+Could you help me understand How do I normalize my features??,Data Processing,Normal
+"Out of curiosity, What's the best way to handle file paths in Python?",Python/Programming,Low
+What's the difference between == and is in Python? - this is blocking my progress,Python/Programming,High
+Really struggling with: What activation function should I use?,Deep Learning,High
+Nothing is working! How do I choose the right optimizer?,Deep Learning,Critical
+"Out of curiosity, Why is my neural network not converging?",Deep Learning,Low
+For future reference: Why is my function returning None?,Python/Programming,Low
+Could you help me understand How do I deal with missing data??,Data Processing,Normal
+How do I read a CSV file using pandas?,Python/Programming,Normal
+I'm curious about What's the best way to handle file paths in Python?,Python/Programming,Normal
+Nothing is working! How do I use list comprehensions effectively?,Python/Programming,Critical
+How do I split my data properly?,Data Processing,Normal
+Really struggling with: What's an autoencoder and when would I use it?,Deep Learning,High
+Nothing is working! What's the best way to handle skewed data?,Data Processing,Critical
+When you have time: How do I implement k-fold cross-validation?,Machine Learning,Low
+Question about: How do I normalize my features?,Data Processing,Normal
+Question about: What's the purpose of the loss function?,Conceptual/Theory,Normal
+Question about: How do I choose the number of layers and neurons?,Deep Learning,Normal
+I'm curious about What's one-hot encoding and when do I use it?,Data Processing,Normal
+What's the difference between SGD and Adam?,Deep Learning,Normal
+Can't figure out What's the no free lunch theorem? - tried everything,Conceptual/Theory,High
+Optional question about What's one-hot encoding and when do I use it?,Data Processing,Low
+I'm curious about Why do we need activation functions?,Conceptual/Theory,Normal
+Question about: Why is my loss not decreasing during training?,Deep Learning,Normal
+Could you help me understand What's one-hot encoding and when do I use it??,Data Processing,Normal
+Can't figure out What's the universal approximation theorem? - tried everything,Conceptual/Theory,High
+Could you help me understand What's an autoencoder and when would I use it??,Deep Learning,Normal
+Could you help me understand How do I vectorize text data efficiently??,Data Processing,Normal
+Really struggling with: What's the purpose of the loss function?,Conceptual/Theory,High
+Just wondering about What's batch normalization and when should I use it? - no rush,Deep Learning,Low
+I'm curious about How do I handle high-cardinality categorical features?,Data Processing,Normal
+How do I fix this IndentationError in my Python code? - assignment due soon,Python/Programming,High
+How do I encode categorical variables?,Data Processing,Normal
+What preprocessing steps are essential before training? - assignment due soon,Data Processing,High
+I'm curious about How do I handle datetime features?,Data Processing,Normal
+Quick question: How do I vectorize text data efficiently?,Data Processing,Normal
+Can't figure out How do I encode categorical variables? - tried everything,Data Processing,High
+Just wondering about How do I merge two dictionaries in Python? - no rush,Python/Programming,Low
+When should I use Random Forest vs Logistic Regression?,Machine Learning,Normal
+What's the no free lunch theorem?,Conceptual/Theory,Normal
+How do I choose the number of layers and neurons?,Deep Learning,Normal
+What's the difference between precision and recall? - been stuck for hours,Machine Learning,High
+I'm curious about What's an autoencoder and when would I use it?,Deep Learning,Normal
+For future reference: What's the purpose of __init__ in a class?,Python/Programming,Low
+Question about: How do I choose the number of layers and neurons?,Deep Learning,Normal
+How do I clean messy data in pandas?,Data Processing,Normal
+Quick question: How do I merge multiple dataframes?,Data Processing,Normal
+Optional question about What's the purpose of __init__ in a class?,Python/Programming,Low
+Quick question: What's the best way to handle file paths in Python?,Python/Programming,Normal
+Quick question: How do I deal with missing data?,Data Processing,Normal
+"System crashed after What's the difference between AI, ML, and Deep Learning? - need immediate help!",Conceptual/Theory,Critical
+When you have time: What's the difference between StandardScaler and MinMaxScaler?,Data Processing,Low
+"Out of curiosity, How do I use list comprehensions effectively?",Python/Programming,Low
+What's regularization and why is it important? - assignment due soon,Machine Learning,High
+What's the purpose of __init__ in a class? - been stuck for hours,Python/Programming,High
+Really struggling with: How do I iterate through a dictionary in Python?,Python/Programming,High
+I'm curious about How do I install packages using pip?,Python/Programming,Normal
+I'm curious about What's batch normalization and when should I use it?,Deep Learning,Normal
+What's the difference between generative and discriminative models?,Conceptual/Theory,Normal
+When you have time: How do I implement attention mechanisms?,Deep Learning,Low
+Nothing is working! How do I perform feature selection?,Machine Learning,Critical
+URGENT: What's the purpose of the loss function?,Conceptual/Theory,Critical
+Emergency: What's the purpose of dropout in neural networks? - presentation tomorrow!,Deep Learning,Critical
+Quick question: How do I handle imbalanced datasets?,Machine Learning,Normal
+Optional question about How do I perform feature selection?,Machine Learning,Low
+For future reference: How do I interpret a confusion matrix?,Machine Learning,Low
+Could you help me understand What's the purpose of dropout in neural networks??,Deep Learning,Normal
+I'm curious about What's regularization and why is it important?,Machine Learning,Normal
+Emergency: What's data augmentation and when should I use it? - presentation tomorrow!,Data Processing,Critical
+Just wondering about What's the difference between a list and a tuple in Python? - no rush,Python/Programming,Low
+Just wondering about How do I choose the number of layers and neurons? - no rush,Deep Learning,Low
+"Out of curiosity, How do I choose between classification and regression?",Machine Learning,Low
+Nothing is working! What's the no free lunch theorem?,Conceptual/Theory,Critical
+Question about: What's the relationship between statistics and ML?,Conceptual/Theory,Normal
+When you have time: How do I handle GPU memory issues?,Deep Learning,Low
+What's the intuition behind backpropagation? - assignment due soon,Conceptual/Theory,High
+Really struggling with: What's label encoding vs one-hot encoding?,Data Processing,High
+Quick question: What's TF-IDF and how do I implement it?,Data Processing,Normal
+Could you help me understand What's the difference between == and is in Python??,Python/Programming,Normal
+When you have time: How do I vectorize text data efficiently?,Data Processing,Low
+For future reference: How do I fix this IndentationError in my Python code?,Python/Programming,Low
+I'm curious about What's the difference between supervised and unsupervised learning?,Machine Learning,Normal
+Quick question: How do I handle text data for ML?,Data Processing,Normal
+"Out of curiosity, How do I perform cross-validation correctly?",Machine Learning,Low
+Quick question: How do I implement a CNN for image classification?,Deep Learning,Normal
+When you have time: How do I handle GPU memory issues?,Deep Learning,Low
+Could you help me understand What's the best way to handle file paths in Python??,Python/Programming,Normal
+Could you help me understand Why am I getting a KeyError when accessing my dictionary??,Python/Programming,Normal
+I'm curious about Can you explain gradient descent intuitively?,Conceptual/Theory,Normal
+Emergency: What's the relationship between statistics and ML? - presentation tomorrow!,Conceptual/Theory,Critical
+Quick question: What learning rate should I start with?,Deep Learning,Normal
+How do I use list comprehensions effectively?,Python/Programming,Normal
+URGENT: How do I encode categorical variables?,Data Processing,Critical
+Could you help me understand What's the difference between epoch and iteration??,Deep Learning,Normal
+For future reference: How do I choose the number of layers and neurons?,Deep Learning,Low
+Really struggling with: Why is my neural network not converging?,Deep Learning,High
+What's the difference between == and is in Python? - been stuck for hours,Python/Programming,High
+HELP! What's feature scaling and when do I need it? - deadline in 2 hours!,Machine Learning,Critical
+Could you help me understand Why is my model accuracy so low??,Machine Learning,Normal
+Quick question: What does 'NoneType' object has no attribute mean?,Python/Programming,Normal
+My code is completely broken - Why is my neural network not converging?,Deep Learning,Critical
+I'm curious about How do I clean messy data in pandas?,Data Processing,Normal
+When you have time: How do I create a virtual environment?,Python/Programming,Low
+Could you help me understand How do I read a CSV file using pandas??,Python/Programming,Normal
+"Out of curiosity, How do I encode categorical variables?",Data Processing,Low
+My code is completely broken - What's an autoencoder and when would I use it?,Deep Learning,Critical
+"Out of curiosity, How do I merge multiple dataframes?",Data Processing,Low
+Quick question: What's the difference between epoch and iteration?,Deep Learning,Normal
+How do I deal with missing data?,Data Processing,Normal
+Can't figure out What's the difference between CNN and RNN? - tried everything,Deep Learning,High
+Just wondering about Can you explain gradient descent intuitively? - no rush,Conceptual/Theory,Low
+How do I handle exceptions in Python? - been stuck for hours,Python/Programming,High
+Just wondering about What's the intuition behind backpropagation? - no rush,Conceptual/Theory,Low
+How do I handle text data for ML?,Data Processing,Normal
+What's the purpose of the loss function? - been stuck for hours,Conceptual/Theory,High
+Can't figure out How do I debug a neural network that's not learning? - tried everything,Deep Learning,High
+Could you help me understand What's the best way to handle skewed data??,Data Processing,Normal
+Really struggling with: How do I implement k-fold cross-validation?,Machine Learning,High
+Can't figure out How do I encode categorical variables? - tried everything,Data Processing,High
+Quick question: How do I choose the number of layers and neurons?,Deep Learning,Normal
+Nothing is working! What's the best way to handle file paths in Python?,Python/Programming,Critical
+"Just wondering about What's the difference between AI, ML, and Deep Learning? - no rush",Conceptual/Theory,Low
+When you have time: What's the difference between epoch and iteration?,Deep Learning,Low
+Can't figure out Why is feature engineering important? - tried everything,Conceptual/Theory,High
+My code is completely broken - Why is my for loop not working as expected?,Python/Programming,Critical
+Question about: What preprocessing steps are essential before training?,Data Processing,Normal
+How do I perform feature selection? - assignment due soon,Machine Learning,High
+Nothing is working! Can you explain gradient descent intuitively?,Conceptual/Theory,Critical
+Just wondering about What's the intuition behind backpropagation? - no rush,Conceptual/Theory,Low
+Quick question: How do I use transfer learning effectively?,Deep Learning,Normal
+When you have time: How do I install packages using pip?,Python/Programming,Low
+How do I remove duplicates from my dataset?,Data Processing,Normal
+Just wondering about How do I handle exceptions in Python? - no rush,Python/Programming,Low
+Quick question: What's the purpose of the loss function?,Conceptual/Theory,Normal
+Can't figure out Can you explain cross-entropy loss intuitively? - tried everything,Conceptual/Theory,High
+Could you help me understand What's the purpose of dropout in neural networks??,Deep Learning,Normal
+Question about: How do I save and load my trained model?,Machine Learning,Normal
+Emergency: What activation function should I use? - presentation tomorrow!,Deep Learning,Critical
+Question about: What's the difference between StandardScaler and MinMaxScaler?,Data Processing,Normal
+I'm curious about How do I handle exceptions in Python?,Python/Programming,Normal
+Could you help me understand What's the difference between append and extend??,Python/Programming,Normal
+"Out of curiosity, How do I debug a neural network that's not learning?",Deep Learning,Low
+Could you help me understand What's the difference between StandardScaler and MinMaxScaler??,Data Processing,Normal
+I'm curious about How do I convert a string to an integer in Python?,Python/Programming,Normal
+When you have time: What metrics should I use to evaluate my classifier?,Machine Learning,Low
+Optional question about What's the purpose of __init__ in a class?,Python/Programming,Low
+Quick question: Why do neural networks work so well?,Conceptual/Theory,Normal
+Can't figure out How do I tune hyperparameters effectively? - tried everything,Machine Learning,High
+Really struggling with: What's the difference between parametric and non-parametric models?,Conceptual/Theory,High
+Quick question: What's batch normalization and when should I use it?,Deep Learning,Normal
+Question about: How do I install packages using pip?,Python/Programming,Normal
+Emergency: What's the connection between linear algebra and ML? - presentation tomorrow!,Conceptual/Theory,Critical
+I'm curious about How do I iterate through a dictionary in Python?,Python/Programming,Normal
+Question about: How do I implement backpropagation?,Deep Learning,Normal
+How do I vectorize text data efficiently? - been stuck for hours,Data Processing,High
+Really struggling with: How do I use list comprehensions effectively?,Python/Programming,High
+I'm curious about How do I read a CSV file using pandas?,Python/Programming,Normal
+Quick question: Can you explain cross-entropy loss intuitively?,Conceptual/Theory,Normal
+Quick question: How do I handle exceptions in Python?,Python/Programming,Normal
+What does 'NoneType' object has no attribute mean? - this is blocking my progress,Python/Programming,High
+Could you help me understand What's the connection between linear algebra and ML??,Conceptual/Theory,Normal
+Could you help me understand How do I merge two dictionaries in Python??,Python/Programming,Normal
+Question about: How do I deal with missing data?,Data Processing,Normal
+I'm curious about What's the difference between supervised and unsupervised learning?,Machine Learning,Normal
+Can't figure out How do I create new features from existing ones? - tried everything,Data Processing,High
+Optional question about How do I tune hyperparameters effectively?,Machine Learning,Low
+Emergency: How do I choose the number of layers and neurons? - presentation tomorrow!,Deep Learning,Critical
+I'm curious about Why am I getting a KeyError when accessing my dictionary?,Python/Programming,Normal
+Just wondering about Why is my model accuracy so low? - no rush,Machine Learning,Low
+Why am I getting an ImportError? - this is blocking my progress,Python/Programming,High
+Question about: How do I fix this IndentationError in my Python code?,Python/Programming,Normal
+Quick question: What's the purpose of train-test split?,Machine Learning,Normal
+Emergency: What's the bias-variance tradeoff? - presentation tomorrow!,Machine Learning,Critical
+"Out of curiosity, What activation function should I use?",Deep Learning,Low
+I'm curious about How do I handle exceptions in Python?,Python/Programming,Normal
+Quick question: How do I debug a neural network that's not learning?,Deep Learning,Normal
+Could you help me understand What's the difference between append and extend??,Python/Programming,Normal
+Quick question: How do I encode categorical variables?,Data Processing,Normal
+What's the purpose of the loss function? - been stuck for hours,Conceptual/Theory,High
+"Out of curiosity, What's one-hot encoding and when do I use it?",Data Processing,Low
+I'm curious about How do I tune hyperparameters effectively?,Machine Learning,Normal
+HELP! How do I fix this IndentationError in my Python code? - deadline in 2 hours!,Python/Programming,Critical
+For future reference: How do I create new features from existing ones?,Data Processing,Low
+Could you help me understand How do I implement a CNN for image classification??,Deep Learning,Normal
+Just wondering about How do I tune hyperparameters effectively? - no rush,Machine Learning,Low
+I'm curious about How do I install packages using pip?,Python/Programming,Normal
+How do I debug my Python script?,Python/Programming,Normal
+HELP! How do I clean messy data in pandas? - deadline in 2 hours!,Data Processing,Critical
+I'm curious about How do I implement k-fold cross-validation?,Machine Learning,Normal
+Really struggling with: How do I handle high-cardinality categorical features?,Data Processing,High
+HELP! Why is my for loop not working as expected? - deadline in 2 hours!,Python/Programming,Critical
+I'm curious about What's batch normalization and when should I use it?,Deep Learning,Normal
+Could you help me understand How do I normalize my features??,Data Processing,Normal
+Question about: How do I implement a CNN for image classification?,Deep Learning,Normal
+Really struggling with: How do I fix this IndentationError in my Python code?,Python/Programming,High
+How do I iterate through a dictionary in Python? - assignment due soon,Python/Programming,High
+I'm curious about How do I convert a string to an integer in Python?,Python/Programming,Normal
+Question about: Why is my loss not decreasing during training?,Deep Learning,Normal
+Quick question: What's the no free lunch theorem?,Conceptual/Theory,Normal
+Could you help me understand How do I handle exceptions in Python??,Python/Programming,Normal
+What's the difference between parametric and non-parametric models?,Conceptual/Theory,Normal
+Why is my model accuracy so low? - this is blocking my progress,Machine Learning,High
+For future reference: Why do we need activation functions?,Conceptual/Theory,Low
+Could you help me understand How do I implement a CNN for image classification??,Deep Learning,Normal
+System crashed after How do I handle missing values in my dataset? - need immediate help!,Machine Learning,Critical
+I'm curious about What's the difference between epoch and iteration?,Deep Learning,Normal
+Quick question: What learning rate should I start with?,Deep Learning,Normal
+I'm curious about How do I build a neural network from scratch?,Deep Learning,Normal
+Quick question: How do I implement backpropagation?,Deep Learning,Normal
+"Out of curiosity, What's the connection between linear algebra and ML?",Conceptual/Theory,Low
+What's the difference between a list and a tuple in Python? - assignment due soon,Python/Programming,High
+"Out of curiosity, What's the purpose of __init__ in a class?",Python/Programming,Low
+Could you help me understand What's label encoding vs one-hot encoding??,Data Processing,Normal
+Could you help me understand How do I build a neural network from scratch??,Deep Learning,Normal
+Quick question: How do I read a CSV file using pandas?,Python/Programming,Normal
+When you have time: What's an autoencoder and when would I use it?,Deep Learning,Low
+Quick question: What's the purpose of __init__ in a class?,Python/Programming,Normal
+Really struggling with: What's the purpose of the loss function?,Conceptual/Theory,High
+I'm curious about Can you explain the curse of dimensionality?,Conceptual/Theory,Normal
+Question about: What's the difference between append and extend?,Python/Programming,Normal
+Why is my loss not decreasing during training?,Deep Learning,Normal
+Question about: How do I perform cross-validation correctly?,Machine Learning,Normal
+Quick question: How do I encode categorical variables?,Data Processing,Normal
+System crashed after How do I implement attention mechanisms? - need immediate help!,Deep Learning,Critical
+I'm curious about How do I perform feature selection?,Machine Learning,Normal
+I'm curious about How do I create a virtual environment?,Python/Programming,Normal
+I'm curious about How do I normalize my features?,Data Processing,Normal
+System crashed after How do I merge multiple dataframes? - need immediate help!,Data Processing,Critical
+Question about: What's the difference between epoch and iteration?,Deep Learning,Normal
+Optional question about Can you explain cross-entropy loss intuitively?,Conceptual/Theory,Low
+How do I merge two dictionaries in Python? - been stuck for hours,Python/Programming,High
+Could you help me understand What's the mathematical intuition behind PCA??,Conceptual/Theory,Normal
+How do I handle datetime features? - this is blocking my progress,Data Processing,High
+For future reference: Why am I getting an ImportError?,Python/Programming,Low
+Just wondering about What learning rate should I start with? - no rush,Deep Learning,Low
+Quick question: What's an autoencoder and when would I use it?,Deep Learning,Normal
+For future reference: What does 'NoneType' object has no attribute mean?,Python/Programming,Low
+Question about: How do I normalize my features?,Data Processing,Normal
+How do I handle imbalanced datasets? - been stuck for hours,Machine Learning,High
+Could you help me understand How do I debug my Python script??,Python/Programming,Normal
+For future reference: What's the best way to handle skewed data?,Data Processing,Low
+Quick question: How do I save and load my trained model?,Machine Learning,Normal
+Nothing is working! What's the purpose of __init__ in a class?,Python/Programming,Critical
+When you have time: What's TF-IDF and how do I implement it?,Data Processing,Low
+Quick question: What's the relationship between statistics and ML?,Conceptual/Theory,Normal
+Nothing is working! What's the purpose of dropout in neural networks?,Deep Learning,Critical
+How do I handle overfitting in my model?,Machine Learning,Normal
+Just wondering about How do I handle imbalanced datasets? - no rush,Machine Learning,Low
+For future reference: Why is my model performing well on training but poorly on test data?,Machine Learning,Low
+I'm curious about How do I fix this IndentationError in my Python code?,Python/Programming,Normal
+I'm curious about What's the best way to handle skewed data?,Data Processing,Normal
+How do I handle overfitting in my model?,Machine Learning,Normal
+Nothing is working! What's the best way to handle outliers?,Data Processing,Critical
+Could you help me understand What's the purpose of __init__ in a class??,Python/Programming,Normal
+Why is my function returning None? - this is blocking my progress,Python/Programming,High
+I'm curious about What's feature scaling and when do I need it?,Machine Learning,Normal
+URGENT: How do I handle text data for ML?,Data Processing,Critical
+Just wondering about How do I use transfer learning effectively? - no rush,Deep Learning,Low
+When you have time: How do I normalize my features?,Data Processing,Low
+Quick question: What's batch normalization and when should I use it?,Deep Learning,Normal
+For future reference: What's the difference between parametric and non-parametric models?,Conceptual/Theory,Low
+HELP! What's the difference between precision and recall? - deadline in 2 hours!,Machine Learning,Critical
+I'm curious about How do I handle imbalanced datasets?,Machine Learning,Normal
+I'm curious about How do I choose between classification and regression?,Machine Learning,Normal
+What's TF-IDF and how do I implement it? - been stuck for hours,Data Processing,High
+What's the difference between parametric and non-parametric models?,Conceptual/Theory,Normal
+How do I choose the number of layers and neurons?,Deep Learning,Normal
+How do I encode categorical variables?,Data Processing,Normal
+Could you help me understand How do I remove duplicates from my dataset??,Data Processing,Normal
+Could you help me understand How do I choose the number of layers and neurons??,Deep Learning,Normal
+Quick question: How do I implement attention mechanisms?,Deep Learning,Normal
+Question about: How do I remove duplicates from my dataset?,Data Processing,Normal
+Can't figure out How do I read a CSV file using pandas? - tried everything,Python/Programming,High
+What does 'NoneType' object has no attribute mean? - this is blocking my progress,Python/Programming,High
+Quick question: How do I choose the right optimizer?,Deep Learning,Normal
+Quick question: Why do neural networks work so well?,Conceptual/Theory,Normal
+Could you help me understand Why is my model accuracy so low??,Machine Learning,Normal
+Question about: How do I normalize my features?,Data Processing,Normal
+Question about: How do I debug a neural network that's not learning?,Deep Learning,Normal
+How do I choose the number of layers and neurons? - this is blocking my progress,Deep Learning,High
+System crashed after How do I create a virtual environment? - need immediate help!,Python/Programming,Critical
+Optional question about How do I normalize my features?,Data Processing,Low
+What's the purpose of the loss function? - been stuck for hours,Conceptual/Theory,High
+Question about: What's the difference between precision and recall?,Machine Learning,Normal
+Question about: Why is my model performing well on training but poorly on test data?,Machine Learning,Normal
+What's feature scaling and when do I need it?,Machine Learning,Normal
+What's the connection between linear algebra and ML? - this is blocking my progress,Conceptual/Theory,High
+Quick question: What's feature scaling and when do I need it?,Machine Learning,Normal
+Really struggling with: What's one-hot encoding and when do I use it?,Data Processing,High
+Quick question: How do I prevent vanishing gradients?,Deep Learning,Normal
+Quick question: Can you explain regularization intuitively?,Conceptual/Theory,Normal
+I'm curious about What's the mathematical intuition behind PCA?,Conceptual/Theory,Normal
+Question about: What's the purpose of __init__ in a class?,Python/Programming,Normal
+Just wondering about What's the mathematical intuition behind PCA? - no rush,Conceptual/Theory,Low
+How do I merge two dictionaries in Python?,Python/Programming,Normal
+I'm curious about What's regularization and why is it important?,Machine Learning,Normal
+Nothing is working! What's the difference between CNN and RNN?,Deep Learning,Critical
+Can't figure out What's the no free lunch theorem? - tried everything,Conceptual/Theory,High
+I'm curious about What metrics should I use to evaluate my classifier?,Machine Learning,Normal
+Just wondering about What's the mathematical intuition behind PCA? - no rush,Conceptual/Theory,Low
+What's the universal approximation theorem? - this is blocking my progress,Conceptual/Theory,High
+Question about: What's label encoding vs one-hot encoding?,Data Processing,Normal
+How do I split my data properly? - this is blocking my progress,Data Processing,High
+Why is my function returning None? - been stuck for hours,Python/Programming,High
+Nothing is working! What's the bias-variance tradeoff?,Machine Learning,Critical
+I'm curious about How do I implement k-fold cross-validation?,Machine Learning,Normal
+Could you help me understand What does 'NoneType' object has no attribute mean??,Python/Programming,Normal
+System crashed after Why am I getting a KeyError when accessing my dictionary? - need immediate help!,Python/Programming,Critical
+For future reference: When should I use Random Forest vs Logistic Regression?,Machine Learning,Low
+URGENT: Why is my model performing well on training but poorly on test data?,Machine Learning,Critical
+For future reference: How do I merge multiple dataframes?,Data Processing,Low
+I'm curious about What's the purpose of train-test split?,Machine Learning,Normal
+URGENT: How do I deal with missing data?,Data Processing,Critical
+Question about: What's the difference between a list and a tuple in Python?,Python/Programming,Normal
+Really struggling with: How do I handle missing values in my dataset?,Machine Learning,High
+Just wondering about What's the difference between precision and recall? - no rush,Machine Learning,Low
+Can't figure out What's the difference between generative and discriminative models? - tried everything,Conceptual/Theory,High
+Just wondering about Why is my model performing well on training but poorly on test data? - no rush,Machine Learning,Low
+How do I create a virtual environment?,Python/Programming,Normal
+What's data augmentation and when should I use it? - assignment due soon,Data Processing,High
+Really struggling with: Why is my neural network not converging?,Deep Learning,High
+Question about: What's the bias-variance tradeoff?,Machine Learning,Normal
+Really struggling with: Why is my model performing well on training but poorly on test data?,Machine Learning,High
+Nothing is working! What does 'NoneType' object has no attribute mean?,Python/Programming,Critical
+"Quick question: What's the difference between AI, ML, and Deep Learning?",Conceptual/Theory,Normal
+How do I debug a neural network that's not learning?,Deep Learning,Normal
+Just wondering about What learning rate should I start with? - no rush,Deep Learning,Low
+"Out of curiosity, How do I debug my Python script?",Python/Programming,Low
+I'm curious about What learning rate should I start with?,Deep Learning,Normal
+System crashed after How do I fix this IndentationError in my Python code? - need immediate help!,Python/Programming,Critical
+Question about: Why am I getting an ImportError?,Python/Programming,Normal
+Question about: What's TF-IDF and how do I implement it?,Data Processing,Normal
+For future reference: How do I handle exceptions in Python?,Python/Programming,Low
+Question about: Why is feature engineering important?,Conceptual/Theory,Normal
+Optional question about What's the connection between linear algebra and ML?,Conceptual/Theory,Low
+Quick question: How do I perform cross-validation correctly?,Machine Learning,Normal
+URGENT: What's the best way to handle file paths in Python?,Python/Programming,Critical
+Optional question about How do I build a neural network from scratch?,Deep Learning,Low
+I'm curious about What's the difference between SGD and Adam?,Deep Learning,Normal
+Can you explain the curse of dimensionality? - this is blocking my progress,Conceptual/Theory,High
+Really struggling with: What's feature scaling and when do I need it?,Machine Learning,High
+Really struggling with: Why is feature engineering important?,Conceptual/Theory,High
+How do I save and load my trained model? - been stuck for hours,Machine Learning,High
+Quick question: What activation function should I use?,Deep Learning,Normal
+Nothing is working! How do I perform cross-validation correctly?,Machine Learning,Critical
+When you have time: How do I deal with missing data?,Data Processing,Low
+I'm curious about Why do neural networks work so well?,Conceptual/Theory,Normal
+When you have time: What learning rate should I start with?,Deep Learning,Low
+Question about: Why is data quality more important than algorithm choice?,Conceptual/Theory,Normal
+What's the difference between epoch and iteration?,Deep Learning,Normal
+How do I merge two dictionaries in Python? - this is blocking my progress,Python/Programming,High
+Question about: What's the purpose of __init__ in a class?,Python/Programming,Normal
+Question about: What's the bias-variance tradeoff?,Machine Learning,Normal
+I'm curious about How do I implement k-fold cross-validation?,Machine Learning,Normal
+What's the best way to handle file paths in Python?,Python/Programming,Normal
+Question about: Why is feature engineering important?,Conceptual/Theory,Normal
+Could you help me understand Can you explain the curse of dimensionality??,Conceptual/Theory,Normal
+Really struggling with: How do I merge multiple dataframes?,Data Processing,High
+How do I tune hyperparameters effectively? - this is blocking my progress,Machine Learning,High
+Optional question about What's the difference between epoch and iteration?,Deep Learning,Low
+"Out of curiosity, How do I handle overfitting in my model?",Machine Learning,Low
+What's the difference between == and is in Python?,Python/Programming,Normal
+Really struggling with: Why is my for loop not working as expected?,Python/Programming,High
+Could you help me understand What's the purpose of the loss function??,Conceptual/Theory,Normal
+For future reference: Why is my loss not decreasing during training?,Deep Learning,Low
+I'm curious about What's data augmentation and when should I use it?,Data Processing,Normal
+Can you explain cross-entropy loss intuitively?,Conceptual/Theory,Normal
+Could you help me understand How do I handle overfitting in my model??,Machine Learning,Normal
+What's one-hot encoding and when do I use it?,Data Processing,Normal
+When you have time: How do I interpret a confusion matrix?,Machine Learning,Low
+Emergency: How do I vectorize text data efficiently? - presentation tomorrow!,Data Processing,Critical
+Quick question: Why is feature engineering important?,Conceptual/Theory,Normal
+My code is completely broken - How do I handle high-cardinality categorical features?,Data Processing,Critical
+Optional question about How do I normalize my features?,Data Processing,Low
+What's label encoding vs one-hot encoding? - this is blocking my progress,Data Processing,High
+How do I choose the number of layers and neurons?,Deep Learning,Normal
+Optional question about Why do we need activation functions?,Conceptual/Theory,Low
+How do I perform feature selection?,Machine Learning,Normal
+Could you help me understand What's the difference between parametric and non-parametric models??,Conceptual/Theory,Normal
+Question about: What's feature scaling and when do I need it?,Machine Learning,Normal
+Why do we need to shuffle data before training? - this is blocking my progress,Conceptual/Theory,High
+Quick question: What's one-hot encoding and when do I use it?,Data Processing,Normal
+Really struggling with: What's the purpose of train-test split?,Machine Learning,High
+Optional question about How do I remove duplicates from my dataset?,Data Processing,Low
+How do I normalize my features?,Data Processing,Normal
+I'm curious about How do I prevent vanishing gradients?,Deep Learning,Normal
+Quick question: What's the difference between generative and discriminative models?,Conceptual/Theory,Normal
+Emergency: What's the bias-variance tradeoff? - presentation tomorrow!,Machine Learning,Critical
+Could you help me understand What metrics should I use to evaluate my classifier??,Machine Learning,Normal
+When you have time: How do I choose the right optimizer?,Deep Learning,Low
+"Out of curiosity, How do I create a virtual environment?",Python/Programming,Low
+Can't figure out What's the difference between supervised and unsupervised learning? - tried everything,Machine Learning,High
+Could you help me understand What's label encoding vs one-hot encoding??,Data Processing,Normal
+What's the relationship between statistics and ML? - been stuck for hours,Conceptual/Theory,High
+Quick question: What's feature scaling and when do I need it?,Machine Learning,Normal
+How do I split my data properly?,Data Processing,Normal
+Really struggling with: How do I fix this IndentationError in my Python code?,Python/Programming,High
+For future reference: How do I handle overfitting in my model?,Machine Learning,Low
+When you have time: What's the purpose of __init__ in a class?,Python/Programming,Low
+What's the connection between linear algebra and ML?,Conceptual/Theory,Normal
+I'm curious about How do I deal with missing data?,Data Processing,Normal
+I'm curious about What's the mathematical intuition behind PCA?,Conceptual/Theory,Normal
+Question about: How do I create new features from existing ones?,Data Processing,Normal
+"Out of curiosity, How do I use transfer learning effectively?",Deep Learning,Low
+"Out of curiosity, How do I normalize my features?",Data Processing,Low
+Optional question about What's the intuition behind backpropagation?,Conceptual/Theory,Low
+For future reference: What metrics should I use to evaluate my classifier?,Machine Learning,Low
+How do I build a neural network from scratch? - assignment due soon,Deep Learning,High
+Question about: What's the intuition behind backpropagation?,Conceptual/Theory,Normal
+Question about: What's regularization and why is it important?,Machine Learning,Normal
+Can't figure out What's the difference between a list and a tuple in Python? - tried everything,Python/Programming,High
+For future reference: How do I merge two dictionaries in Python?,Python/Programming,Low
+Emergency: How do I handle text data for ML? - presentation tomorrow!,Data Processing,Critical
+Question about: How do I create a virtual environment?,Python/Programming,Normal
+Really struggling with: What's the purpose of dropout in neural networks?,Deep Learning,High
+What's the difference between CNN and RNN?,Deep Learning,Normal
+I'm curious about What's the difference between a list and a tuple in Python?,Python/Programming,Normal
+Just wondering about Why is my loss not decreasing during training? - no rush,Deep Learning,Low
+How do I implement attention mechanisms? - been stuck for hours,Deep Learning,High
+"Out of curiosity, How do I implement k-fold cross-validation?",Machine Learning,Low
